@@ -1,0 +1,33 @@
+{
+  "project": "bdd277d337b42ea3120803169e03d55c65a4cbe1584a92c539be9cf106b063bb",
+  "engine": "river",
+  "mode": "ALL",
+  "checked": 3,
+  "total": 3,
+  "rows": [
+    {
+      "title": "",
+      "size": 3876,
+      "sha256": "f56a5d9f2fe7fa0043843aa963e909254cb9fd50681ad632f93421bf2ea0afdb",
+      "project": "bdd277d337b42ea3120803169e03d55c65a4cbe1584a92c539be9cf106b063bb",
+      "delta": 0
+    },
+    {
+      "title": "River",
+      "size": 3886,
+      "sha256": "4081a0e0985b126f04ee1d4bdfa61355d6231d745fa5ee63eee07cc7bdeec4ec",
+      "project": "b9926a1e5dd42fb07d80ed4a639564e012c805c7b49a812ad103bde2f86f2a6d",
+      "delta": 10
+    },
+    {
+      "title": "R",
+      "size": 3884,
+      "sha256": "0e5e84c1b4c1461c7197e6492eeb8d4951d9c26944ac9c71620012fe6dae5d2e",
+      "project": "a5b1cca3e95af78fc1ded499be4c7c76de7944ee67bdd1552571a089ca95cd12",
+      "delta": 8
+    }
+  ],
+  "original": "",
+  "current": "",
+  "best": ""
+}

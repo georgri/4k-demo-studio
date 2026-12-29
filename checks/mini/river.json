@@ -1,0 +1,464 @@
+{
+  "project": "bdd277d337b42ea3120803169e03d55c65a4cbe1584a92c539be9cf106b063bb",
+  "engine": "river",
+  "mode": "ALL",
+  "catalog": true,
+  "mini": true,
+  "windowTitle": "",
+  "profile": "base",
+  "total": 23,
+  "checked": 23,
+  "rows": [
+    {
+      "index": null,
+      "type": "iris",
+      "name": "Круглое боке",
+      "layer": {
+        "type": "iris",
+        "mini": true
+      },
+      "alone": 3882,
+      "extra": 6,
+      "build": "01-iris",
+      "profile": "mini"
+    },
+    {
+      "index": null,
+      "type": "oval",
+      "name": "Овальное боке",
+      "layer": {
+        "type": "oval",
+        "mini": true
+      },
+      "alone": 3885,
+      "extra": 9,
+      "build": "02-oval",
+      "profile": "mini"
+    },
+    {
+      "index": null,
+      "type": "rack",
+      "name": "Перевод фокуса",
+      "layer": {
+        "type": "rack",
+        "mini": true
+      },
+      "alone": 3895,
+      "extra": 19,
+      "build": "03-rack",
+      "profile": "mini"
+    },
+    {
+      "index": null,
+      "type": "tilt",
+      "name": "Наклон плоскости резкости",
+      "layer": {
+        "type": "tilt",
+        "mini": true
+      },
+      "alone": 3893,
+      "extra": 17,
+      "build": "04-tilt",
+      "profile": "mini"
+    },
+    {
+      "index": null,
+      "type": "dolly",
+      "name": "Компенсированный наезд",
+      "layer": {
+        "type": "dolly",
+        "mini": true
+      },
+      "alone": 3897,
+      "extra": 21,
+      "build": "05-dolly",
+      "profile": "mini"
+    },
+    {
+      "index": null,
+      "type": "breathing",
+      "name": "Дыхание фокуса",
+      "layer": {
+        "type": "breathing",
+        "mini": true
+      },
+      "alone": 3893,
+      "extra": 17,
+      "build": "06-breathing",
+      "profile": "mini"
+    },
+    {
+      "index": null,
+      "type": "ghost",
+      "name": "Внутренние блики · Lens flare",
+      "layer": {
+        "type": "ghost",
+        "mini": true
+      },
+      "alone": 3880,
+      "extra": 4,
+      "build": "07-ghost",
+      "profile": "mini"
+    },
+    {
+      "index": null,
+      "type": "streak",
+      "name": "Анаморфная полоса",
+      "layer": {
+        "type": "streak",
+        "mini": true
+      },
+      "alone": 3881,
+      "extra": 5,
+      "build": "08-streak",
+      "profile": "mini"
+    },
+    {
+      "index": null,
+      "type": "star",
+      "name": "Дифракционные лучи",
+      "layer": {
+        "type": "star",
+        "mini": true
+      },
+      "alone": 3879,
+      "extra": 3,
+      "build": "09-star",
+      "profile": "mini"
+    },
+    {
+      "index": null,
+      "type": "bloom",
+      "name": "Мягкое свечение · Bloom",
+      "layer": {
+        "type": "bloom",
+        "mini": true
+      },
+      "alone": 3879,
+      "extra": 3,
+      "build": "10-bloom",
+      "profile": "mini"
+    },
+    {
+      "index": null,
+      "type": "halo",
+      "name": "Ореол плёнки · Halation",
+      "layer": {
+        "type": "halo",
+        "mini": true
+      },
+      "alone": 3895,
+      "extra": 19,
+      "build": "11-halo",
+      "profile": "mini"
+    },
+    {
+      "index": null,
+      "type": "rays",
+      "name": "Объёмные лучи",
+      "layer": {
+        "type": "rays",
+        "mini": true
+      },
+      "alone": 3892,
+      "extra": 16,
+      "build": "12-rays",
+      "profile": "mini"
+    },
+    {
+      "index": null,
+      "type": "fringe",
+      "name": "Хроматическая аберрация",
+      "layer": {
+        "type": "fringe",
+        "mini": true
+      },
+      "alone": 3895,
+      "extra": 19,
+      "build": "13-fringe",
+      "profile": "mini"
+    },
+    {
+      "index": null,
+      "type": "shade",
+      "name": "Виньетка",
+      "layer": {
+        "type": "shade",
+        "mini": true
+      },
+      "alone": 3880,
+      "extra": 4,
+      "build": "14-shade",
+      "profile": "mini"
+    },
+    {
+      "index": null,
+      "type": "grain",
+      "name": "Плёночное зерно",
+      "layer": {
+        "type": "grain",
+        "mini": true
+      },
+      "alone": 3879,
+      "extra": 3,
+      "build": "15-grain",
+      "profile": "mini"
+    },
+    {
+      "index": null,
+      "type": "leak",
+      "name": "Засветка плёнки · Light leak",
+      "layer": {
+        "type": "leak",
+        "mini": true
+      },
+      "alone": 3891,
+      "extra": 15,
+      "build": "16-leak",
+      "profile": "mini"
+    },
+    {
+      "index": null,
+      "type": "pan",
+      "name": "Смаз движения",
+      "layer": {
+        "type": "pan",
+        "mini": true
+      },
+      "alone": 3890,
+      "extra": 14,
+      "build": "17-pan",
+      "profile": "mini"
+    },
+    {
+      "index": null,
+      "type": "float",
+      "name": "Покачивание камеры",
+      "layer": {
+        "type": "float",
+        "mini": true
+      },
+      "alone": 3880,
+      "extra": 4,
+      "build": "18-float",
+      "profile": "mini"
+    },
+    {
+      "index": null,
+      "type": "weave",
+      "name": "Дрожание плёнки",
+      "layer": {
+        "type": "weave",
+        "mini": true
+      },
+      "alone": 3894,
+      "extra": 18,
+      "build": "19-weave",
+      "profile": "mini"
+    },
+    {
+      "index": null,
+      "type": "echo",
+      "name": "Послесвечение · Afterimage",
+      "layer": {
+        "type": "echo",
+        "mini": true
+      },
+      "alone": 3918,
+      "extra": 42,
+      "build": "20-echo",
+      "profile": "mini"
+    },
+    {
+      "index": null,
+      "type": "dirt",
+      "name": "Пыль на объективе",
+      "layer": {
+        "type": "dirt",
+        "mini": true
+      },
+      "alone": 3897,
+      "extra": 21,
+      "build": "21-dirt",
+      "profile": "mini"
+    },
+    {
+      "index": null,
+      "type": "heat",
+      "name": "Тепловая дымка",
+      "layer": {
+        "type": "heat",
+        "mini": true
+      },
+      "alone": 3898,
+      "extra": 22,
+      "build": "22-heat",
+      "profile": "mini"
+    }
+  ],
+  "base": 3876,
+  "size": 3876,
+  "builds": [
+    {
+      "tag": "base",
+      "size": 3876,
+      "sha256": "f56a5d9f2fe7fa0043843aa963e909254cb9fd50681ad632f93421bf2ea0afdb",
+      "project": "a9056620978771d105891fd4ca4504150ee362a59c1f115cfe7b954f059739aa",
+      "profile": "base"
+    },
+    {
+      "tag": "01-iris",
+      "size": 3882,
+      "sha256": "34757829961823a2aa55cbbaa6479256670863a476deeae56cc92e14247e9859",
+      "project": "9b6052402149e7ca73d08172f250be249e26ced54120c8997be3348827ec121e",
+      "profile": "mini"
+    },
+    {
+      "tag": "02-oval",
+      "size": 3885,
+      "sha256": "e9742f8a0290abd79e79bc2479c6c9f8efe33c7de0986cd426d6b25da787a203",
+      "project": "e594129c29a29610c5651ea597d3c7a9e69d4c8cb98cb9e9f3ecbcec3c16e954",
+      "profile": "mini"
+    },
+    {
+      "tag": "03-rack",
+      "size": 3895,
+      "sha256": "195b0a411616ed358f949e2354bf922f650caebde425c3866d191cfd5fcf7dc5",
+      "project": "87d49d15e56aa9d7462f4e2c4dee18d94034440613c103a3550b1c7c19eac5fa",
+      "profile": "mini"
+    },
+    {
+      "tag": "04-tilt",
+      "size": 3893,
+      "sha256": "402b01064d847ad0c32788bf2e9514012aa66b53cd7c335f77b3457f455f2fcc",
+      "project": "644ab0ce0ae6674735853c0e36d4bbc314216b09808772cc58f97ada1e8c4585",
+      "profile": "mini"
+    },
+    {
+      "tag": "05-dolly",
+      "size": 3897,
+      "sha256": "bcef8c737bdc2934e421aa4758529704d2412299fd6ee518cbba0c32f45e3b7a",
+      "project": "44593d86e9bd8ad062dd4c295bf5b1278eb2a9cac728bf14802a340fe833e6cc",
+      "profile": "mini"
+    },
+    {
+      "tag": "06-breathing",
+      "size": 3893,
+      "sha256": "d91f992375315c670e089e2fac55ea20489d5dec8b32047962799184e4bdaf5c",
+      "project": "62d77614f63ddec34be7dd6bff13533d794472804e0c02bf1aea6a23b02221ab",
+      "profile": "mini"
+    },
+    {
+      "tag": "07-ghost",
+      "size": 3880,
+      "sha256": "fe1691171b41c277fed16d3e0b2c76addcc5dd6a964ed2d6135ed82ec9ff1dd2",
+      "project": "817596aa2c87473dfe3692c7dcb47c3c9b9413c527b6263a53be02f962d9a51d",
+      "profile": "mini"
+    },
+    {
+      "tag": "08-streak",
+      "size": 3881,
+      "sha256": "252ce6df2b1aa89adec4f46bcb0234f0a09093db8924bdea68f0717056bbb4b7",
+      "project": "b126afe287e882bd29d7a65e67fcddd948722ba5264c29a11ff6ebcbd3177733",
+      "profile": "mini"
+    },
+    {
+      "tag": "09-star",
+      "size": 3879,
+      "sha256": "b539bee3654d6b2b8da78532784559a8ba9241142412d4b8a700eb82f6b8ceb0",
+      "project": "161b26f20938d73eedba16285ebf341da2a2cf207d287ab558116876255035f4",
+      "profile": "mini"
+    },
+    {
+      "tag": "10-bloom",
+      "size": 3879,
+      "sha256": "79ecc15ae0d3d9c0e79399895dd4f4fe97f22ff1bd9d61edb689e4778b6409e4",
+      "project": "0afe5aeacd6dd8fecd6bf1268b55c6b42c956ef459bb88b49bb2216d7e620d49",
+      "profile": "mini"
+    },
+    {
+      "tag": "11-halo",
+      "size": 3895,
+      "sha256": "00e90c964bcc2e3b72a1b957ddd7ab8d49058cae60abcb327fe4a606f68a0349",
+      "project": "69a778942a8ecb5b2737a1532db4289824bb28114cd80d56dfd32cc572ebe447",
+      "profile": "mini"
+    },
+    {
+      "tag": "12-rays",
+      "size": 3892,
+      "sha256": "9e1a90258f499db636a233824ca4524e2c5446cd361c722705277b6185c73b83",
+      "project": "499fac6e304facf39adf8682f599bf972a356e73a413a42350c938b19f368230",
+      "profile": "mini"
+    },
+    {
+      "tag": "13-fringe",
+      "size": 3895,
+      "sha256": "0295e2b7ad5043616b459fabaf7ef4f000fa4187576d13ab787a5552ecc048b7",
+      "project": "b06465de21a4f170776c0f3077eaa3e53c3f73f44f9b82254f800305b2e6152e",
+      "profile": "mini"
+    },
+    {
+      "tag": "14-shade",
+      "size": 3880,
+      "sha256": "afa3b3d277f8aefe4773604e85a79f5943631153ea809a62a3974ee0e24d215f",
+      "project": "d71bd4250a3543e4b6212de0b2633d06b19282b3332cafe9bc408ac1adde5aa1",
+      "profile": "mini"
+    },
+    {
+      "tag": "15-grain",
+      "size": 3879,
+      "sha256": "c53b5f8797fbe16515c52a62c8107fde3e3167068992b816537a0fdfebf19a5b",
+      "project": "eccf3d157697289ec4b3a671c60cf8980874d115f3562351d8fcbff5110ce315",
+      "profile": "mini"
+    },
+    {
+      "tag": "16-leak",
+      "size": 3891,
+      "sha256": "56151878493d4f846c0d6fc75a5548be3c3206e7a3fe64493a2cb367523c9976",
+      "project": "5bbb581b74d57cdd4b16d50b78c4fff4f4d96c2fa874a4d894c9226fed788d50",
+      "profile": "mini"
+    },
+    {
+      "tag": "17-pan",
+      "size": 3890,
+      "sha256": "99db99d5d30f8d6d70aec3d7ad6ebe5dc6d23e93e514a3f8d4a7c4694567b210",
+      "project": "20c22c73bef6c6bc16fffe6d6e00a9d1872df7392b73a50d2e8d3b76822d0ae8",
+      "profile": "mini"
+    },
+    {
+      "tag": "18-float",
+      "size": 3880,
+      "sha256": "db1687bcbeafb3cd093539701e2f0e010545fb26c9bd9253b28319419e3770ce",
+      "project": "34784542a55189d268940ba79470effb98a4021242cbf982fb60ee45d14677a4",
+      "profile": "mini"
+    },
+    {
+      "tag": "19-weave",
+      "size": 3894,
+      "sha256": "3980353084a885781bd25a1179c319ea0bec2f240cfa30088b29d18a60ff380d",
+      "project": "b3e4d3bedc90992b411e57171878277290ffcccc8990eab0acabdefdabb4ced4",
+      "profile": "mini"
+    },
+    {
+      "tag": "20-echo",
+      "size": 3918,
+      "sha256": "32205fcaee4235b76b23bab4abb710a636f256c96466437a0349ea2ddcbf9d2c",
+      "project": "7881f0ea91f296de834a128c546b55e28dea832fa103e64c5329cf851650ace1",
+      "profile": "mini"
+    },
+    {
+      "tag": "21-dirt",
+      "size": 3897,
+      "sha256": "5f83fa1228a9e0024d8a10190bd44785d5838675e806d7bb9e556194cad9b154",
+      "project": "730e49dc3c13d55b79e0a0fa9c96a3a88f6c45b66256814fe11f6e0c24861d48",
+      "profile": "mini"
+    },
+    {
+      "tag": "22-heat",
+      "size": 3898,
+      "sha256": "011d65fd1e33d04481c35e122ea8443f873dd5d2e52252ccd94c9aff047f246c",
+      "project": "4b58de084bec542e6f830534e3fb231526a191de1c7c6ceddd287740b4dc9db0",
+      "profile": "mini"
+    }
+  ]
+}

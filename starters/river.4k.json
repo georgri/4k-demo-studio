@@ -1,0 +1,130 @@
+{
+  "format": "4k-demo-studio/1",
+  "engine": "river",
+  "title": "Новый проект",
+  "graphics": {
+    "shader": "#version 130\nout vec4 o;\nuniform int t;\n\nvoid main()\n{\n    vec2 uv = gl_FragCoord.xy / vec2(1920.,1080.);\n    float seconds = float(t) * .001;\n    vec3 color = vec3(0.);\n    o = vec4(color * {{graphics.exposure}}, 1.);\n}\n",
+    "exposure": 1,
+    "gamma": 1,
+    "grain": 0,
+    "blue": 1,
+    "amber": 1
+  },
+  "camera": {
+    "keys": [],
+    "x": 0,
+    "height": 2,
+    "yaw": 0,
+    "pitch": 0,
+    "sway": 0,
+    "shock": 0,
+    "roll": 0,
+    "lens": 1,
+    "drop": 98
+  },
+  "music": {
+    "speed": 10,
+    "first": 0,
+    "second": 0,
+    "returnX": 0,
+    "bogies": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "synth": {
+    "seed": 1,
+    "brown": 8,
+    "rumble": 6,
+    "clack": 4,
+    "traffic": 0,
+    "train": 0,
+    "impact": 0
+  },
+  "motion": {
+    "flowX": 0,
+    "flowY": 0,
+    "beacon": 1,
+    "signal": 2
+  },
+  "labels": {
+    "camera": [
+      "Набережная",
+      "Падение",
+      "Земля"
+    ],
+    "motion": [
+      "Река",
+      "Второй проход",
+      "Титры"
+    ],
+    "music": [
+      "Гул",
+      "А",
+      "C",
+      "Удар"
+    ]
+  },
+  "panels": {
+    "graphics": [
+      {"title":"Изображение","controls":[
+        {"key":"exposure","label":"Экспозиция","min":0.02,"max":3,"step":0.01,"default":1},
+        {"key":"gamma","label":"Гамма","min":0.1,"max":1.5,"step":0.01,"default":1},
+        {"key":"grain","label":"Зерно","min":0,"max":0.4,"step":0.001,"default":0}
+      ]},
+      {"title":"Свет","controls":[
+        {"key":"blue","label":"Подсветка моста","min":1,"max":1200,"step":0.5,"default":1},
+        {"key":"amber","label":"Фонари","min":1,"max":250,"step":0.5,"default":1}
+      ]}
+    ],
+    "music": [
+      {"title":"Движение поездов","controls":[
+        {"key":"speed","label":"Скорость составов","min":8,"max":45,"step":1,"unit":"м/с","default":10},
+        {"key":"first","label":"Старт A","min":0,"max":3500,"step":1,"unit":"м","default":0},
+        {"key":"returnX","label":"Встречный B","min":0,"max":2000,"step":1,"unit":"м","default":0},
+        {"key":"second","label":"Старт C","min":0,"max":4000,"step":1,"unit":"м","default":0}
+      ]},
+      {"title":"Ритм","hint":"Позиции колёс в двенадцатиметровом цикле. Скорость и старт поездов общие для GLSL и звука.","controls":[
+        {"key":"bogies","label":"Стук колёс","min":0,"max":11999,"step":1,"unit":"мм","default":[0,0,0,0]}
+      ]}
+    ],
+    "synth": [
+      {"title":"Фильтры","tag":"22 050 Гц","controls":[
+        {"key":"seed","label":"Шумовой ключ","min":1,"max":65535,"step":1,"default":1},
+        {"key":"brown","label":"Спад гула","min":4,"max":12,"step":1,"default":8},
+        {"key":"rumble","label":"Фильтр поезда","min":1,"max":12,"step":1,"default":6},
+        {"key":"clack","label":"Фильтр стука","min":1,"max":12,"step":1,"default":4}
+      ]},
+      {"title":"Уровни","controls":[
+        {"key":"traffic","label":"Улица","min":0,"max":300,"step":1,"default":0},
+        {"key":"train","label":"Громкость поезда","min":0,"max":10,"step":1,"default":0},
+        {"key":"impact","label":"Удар о землю","min":0,"max":420,"step":1,"default":0}
+      ]}
+    ],
+    "camera": [
+      {"title":"Параметры","controls":[
+        {"key":"x","label":"Точка X","min":-4,"max":5,"step":0.01,"unit":"м","default":0},
+        {"key":"height","label":"Высота","min":1.46,"max":3,"step":0.01,"unit":"м","default":2},
+        {"key":"yaw","label":"Горизонталь","min":-2,"max":2,"step":0.001,"default":0},
+        {"key":"pitch","label":"Вертикаль","min":-1,"max":1,"step":0.001,"default":0},
+        {"key":"sway","label":"Дрожание","min":0,"max":0.06,"step":0.0001,"default":0},
+        {"key":"shock","label":"Срыв","min":0,"max":0.25,"step":0.001,"default":0},
+        {"key":"roll","label":"Поворот","min":0,"max":3.14,"step":0.01,"unit":"рад","default":0},
+        {"key":"lens","label":"Фокус","min":0.5,"max":4,"step":0.01,"default":1},
+        {"key":"drop","label":"Начало финала","min":30,"max":98,"step":1,"unit":"с","default":98}
+      ]}
+    ],
+    "motion": [
+      {"title":"Вода","controls":[
+        {"key":"flowX","label":"Течение X","min":-2,"max":2,"step":0.01,"default":0},
+        {"key":"flowY","label":"Течение Y","min":-2,"max":2,"step":0.01,"default":0}
+      ]},
+      {"title":"Огни","controls":[
+        {"key":"beacon","label":"Маяк","min":1,"max":24,"step":0.1,"unit":"с","default":1},
+        {"key":"signal","label":"Светофор","min":2,"max":120,"step":0.5,"unit":"с","default":2}
+      ]}
+    ]
+  }
+}

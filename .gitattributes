@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.exe binary
+*.png binary
+*.cfg binary
+*.cmd text eol=crlf
+tools/*-LICENSE.txt -text whitespace=cr-at-eol,-blank-at-eof

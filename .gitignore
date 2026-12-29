@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv/
+/build/
+/workspace/
+/tools/local.json
+/.cache/
+/dist/
+*.log
+.env
+.env.*

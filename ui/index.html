@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>4K Demo Studio</title>
+<link rel="icon" href="mark.svg"><link rel="stylesheet" href="app.css">
+<link rel="stylesheet" href="optics.css">
+</head>
+<body>
+<header>
+  <div class="brand"><img src="mark.svg" width="32" height="32" alt="4K"> <strong>Demo Studio</strong></div>
+  <button id="title" title="Открыть библиотеку проектов"><span id="projectName">Загрузка…</span><i data-icon="chev"></i></button>
+  <span id="dirty"></span>
+  <div class="row history"><button data-icon="undo" id="undo" title="Отменить · ⌘/Ctrl Z"></button><button data-icon="redo" id="redo" title="Повторить · ⇧⌘/Ctrl Z"></button></div>
+  <div class="flex"></div>
+  <button id="open" title="Открыть проект · ⌘/Ctrl O"><i data-icon="folder"></i><span>Открыть</span></button>
+  <div class="split"><button id="save" title="Сохранить в рабочей папке · ⌘/Ctrl S"><i data-icon="save"></i><span>Сохранить</span></button><button data-icon="chev" id="files" title="Сохранить как, экспорт проекта и звука"></button></div>
+  <div class="divider"></div>
+  <button id="code" title="Исходники · ⌘/Ctrl E"><i data-icon="code"></i><span>Код</span></button>
+  <button class="hot" id="build" title="Собрать Windows EXE · ⌘/Ctrl B"><i data-icon="build"></i><span>Собрать EXE</span></button>
+</header>
+<main>
+ <aside class="nav">
+    <div class="bar"><h2>Проект</h2><span class="flex"></span><button id="editName" data-icon="pen" title="Переименовать проект"></button><button id="newProject" data-icon="plus" title="Новый проект"></button></div>
+    <nav id="tracks"></nav>
+    <div class="bar line"><h2 id="listHeading">Слои</h2><span class="flex"></span>
+      <button id="add" data-icon="plus" title="Добавить"></button>
+    </div>
+    <div id="layers" class="scroll"></div>
+    <button class="footBudget" id="budget" title="Посмотреть распределение байтов">
+      <span class="row"><small id="meterName">Эталон</small><span class="flex"></span><i data-icon="bars"></i></span>
+      <span id="meterText"></span><span class="meter"><span id="meterFill"></span></span>
+    </button>
+ </aside>
+ <section class="view" id="view">
+    <div class="bar monitor">
+      <h2>Кадр</h2>
+      <span class="flex"></span>
+      <button id="monitorFx" aria-label="Эффекты в мониторе" hidden>FX</button>
+      <button id="refresh" data-icon="refresh" title="Обновить рендер · ⌘/Ctrl Enter"></button>
+      <select id="quality" title="Размер предпросмотра" aria-label="Размер предпросмотра">
+        <option value="640">360p</option><option value="960">540p</option><option value="1280" selected>720p</option><option value="1920">1080p</option><option value="3840">2160p</option>
+      </select>
+      <button id="zoom" title="Масштаб мониторa · колесо над кадром, двойной щелчок для сброса">100 %</button>
+      <button id="capture" data-icon="camera" title="Сохранить PNG"></button>
+      <button id="expand" data-icon="expand" title="Развернуть монитор · F"></button>
+    </div>
+    <div class="stage" id="stage">
+      <div class="surface" id="surface">
+        <canvas id="screen" width="1280" height="720"></canvas>
+        <canvas id="gl" width="1280" height="720" hidden></canvas>
+        <canvas id="fxCanvas" width="1280" height="720" hidden></canvas>
+      </div>
+      <canvas id="overlay"></canvas>
+      <div id="loading" role="status"><i class="spinner"></i><span>Загружаю проект</span></div>
+      <div id="previewError" role="alert" hidden>
+        <strong id="previewReason"></strong>
+        <p id="previewAdvice"></p>
+        <div class="row">
+          <button id="retryPreview" class="plain">Повторить</button>
+          <button id="previewDetails">Подробности</button>
+          <button id="rescueProject">Скачать проект</button>
+        </div>
+      </div>
+      <div id="hint" hidden></div>
+    </div>
+    <div class="transport">
+      <div class="row clock">
+        <span id="clock">00:00.000</span><span class="faint" id="total"></span>
+      </div>
+      <div class="buttons row">
+        <button id="loop" data-icon="loop" title="Повтор · L"></button>
+        <button id="begin" data-icon="begin" title="К началу · Home"></button>
+        <button id="prev" data-icon="prev" title="Предыдущий кадр · ←"></button>
+        <button id="play" class="round" data-icon="play" title="Пуск или пауза · Пробел"></button>
+        <button id="next" data-icon="next" title="Следующий кадр · →"></button>
+        <button id="end" data-icon="end" title="К последнему кадру · End"></button>
+        <button id="mute" data-icon="volume" title="Звук · M"></button>
+      </div>
+      <div class="row frameBox"><label for="frame">Кадр</label><input id="frame" aria-label="Номер кадра" min="0" value="0" type="number"><span id="last"></span></div>
+    </div>
+ </section>
+ <aside class="inspect">
+    <div class="bar"><h2>Инспектор</h2><span class="flex"></span><button id="panels" title="Настроить группы и параметры"><i data-icon="settings"></i>Панели</button><button id="sectionCode" data-icon="code" title="Редактировать JSON дорожки"></button><button id="reset" data-icon="reset" title="Восстановить значения параметров проекта"></button></div>
+    <div id="inspector" class="scroll"></div>
+ </aside>
+</main>
+<section class="timeline" id="timeline">
+    <div class="row topLine">
+      <h2>Монтаж</h2><div class="divider"></div>
+      <select id="fps" aria-label="Монтажная частота"><option>24 fps</option><option>25 fps</option><option>30 fps</option><option>50 fps</option><option selected>60 fps</option><option>120 fps</option></select>
+      <button id="prevcue" data-icon="prevcue" title="Предыдущий маркер · ["></button>
+      <button id="nextcue" data-icon="nextcue" title="Следующий маркер · ]"></button>
+      <button id="key" title="Добавить ключ камеры · K"><i data-icon="key"></i><span>Ключ</span></button>
+      <span class="flex"></span>
+      <label class="volume"><i data-icon="volume"></i><input id="volume" type="range" min="0" max="100" value="65" title="Громкость прослушивания" aria-label="Громкость прослушивания"></label>
+      <div class="divider"></div>
+      <button id="out" data-icon="minus" title="Уменьшить масштаб шкалы"></button>
+      <input id="scale" type="range" min="0" max="6" step=".1" value="0" aria-label="Масштаб времени">
+      <button id="in" data-icon="plus" title="Увеличить масштаб шкалы"></button>
+      <button id="fit" data-icon="fit" title="Показать весь хронометраж"></button>
+    </div>
+    <div class="lanes">
+       <div id="laneLabels"><div class="rulerTitle">МИН · СЕК</div>
+         <button data-lane="camera"><i data-icon="video"></i>Камера</button>
+         <button data-lane="motion"><i data-icon="motion"></i>Анимация</button>
+         <button data-lane="music"><i data-icon="wave"></i>Звук</button>
+       </div>
+       <div id="timelineBody"><canvas id="timelineCanvas" aria-label="Шкала времени"></canvas><div id="playhead"></div><div id="hover" hidden></div></div>
+    </div>
+    <div class="scrollbar" id="scrollbar"><div></div></div>
+</section>
+<footer><span id="lamp"></span><span id="status" role="status">Инициализация</span><span class="flex"></span><span id="driver"></span><span id="soundInfo"></span><button id="tools" title="Зависимости сборки"><i data-icon="settings"></i>Инструменты</button><button id="help" title="Справка и клавиши · ?"><i data-icon="help"></i></button></footer>
+<input type="file" id="inputFile" accept=".json,.frag,.c,.h" hidden>
+<dialog id="modal"></dialog>
+<div id="menu" hidden></div>
+<div id="toast" hidden></div>
+<script type="module" src="app.js"></script>
+</body></html>
